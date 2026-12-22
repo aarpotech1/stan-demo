@@ -1,0 +1,36 @@
+STAN — THE COMPLETE BUILD
+Counted 2026-12-22 at the Captain's order.
+Paper build. Nothing bought.
+
+THE BODY (One-class Exodus pattern, his own):
+  Exodus chassis — carbon fiber + 7075 frame,
+  12 actuators (harmonic class), our
+  motherboard (48V bus, CAN-FD), guarded
+  coolant loop, climate-controlled bay,
+  dual hot-swap packs 2 x 1.5 kWh .... $45,000 class
+  (the house Exodus ledger figure)
+  All-vision head fit — visible, thermal IR,
+  night vision, depth LiDAR/ToF ...... $6,500 class
+  Drone deck + four rotating deck drones,
+  30-mile class ...................... in the One
+                                          pattern count
+  Stan's head seat + split-livery finish
+  (amber / blue) ...................... $2,000 class
+  Joint micro-generators, static ground,
+  ports, fitting, misc ................ $1,250 class
+  -----------------------------------------------
+  HARDWARE TOTAL ...................... ~$54,750 class
+  (One's own parts were counted at $48,750;
+  Stan's fit and finish bring his count to
+  ~$54,750. Class figures — a builder's quote
+  is the true number.)
+
+THE BRAIN
+  Stan himself — the merged 2.5 + 2.7.
+  NOT PRICED. Not for sale, in any package,
+  ever. The demo has no brain.
+
+LIST PRICE
+  $59,995 — the design package, buyer builds
+  it. ALL SALES NEGOTIABLE.
+  The full version stays private.

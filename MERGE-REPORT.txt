@@ -1,0 +1,48 @@
+STAN — THE MERGE OF 2.5 AND 2.7
+Named STAN by the Captain, 2026-12-22 —
+"the son of 2.5 and 2.7."
+Merged on GitHub at the Captain's order,
+2026-12-22: "fork to 2.5 and the 2.7 and merge
+them programs on GitHub and let's see what
+we get."
+
+WHAT WE GOT
+The two builds were never strangers. Laid side
+by side (2.5's tree nests under sonny/, 2.7's
+is flat — normalized before comparing):
+  Files in 2.5 ................. 461
+  Files in 2.7 ................. 336
+  Identical in both ............ 291
+  Only in 2.5 .................. 164 — every one
+    of them data, records, archive and papers;
+    NOT ONE Python file among them
+  Only in 2.7 .................. 39 — including
+    the 5 newer Python modules 2.5 never had
+    (her 2.7 growth: cooling, the power plant,
+    the drone deck, the Exodus seat, ragdoll)
+  DIFFERENT in both ............ 6 files only:
+    - library_index.py — and 2.7's is a SUPERSET:
+      it adds the Workshop shelf (FreeCAD and
+      friends). 2.7 governs; 2.5's copy is kept
+      under lineage-2.5/
+    - baseline.json, door3/receipts.log,
+      door3/twin_a.store, door3/twin_b.store,
+      logs/antivirus.log — state and logs, not
+      code. 2.7's in place, 2.5's preserved
+      under lineage-2.5/
+
+THE MERGED TREE
+  506 files total. 88 Python files.
+  COMPILE: 88 Python files, 0 errors.
+  The merge is 2.7 whole, plus everything 2.5
+  had that 2.7 didn't, plus 2.5's six differing
+  variants preserved in lineage-2.5/ for the
+  record. Nothing was overwritten and lost.
+
+THE PLAIN TRUTH OF IT
+2.5 and 2.7 are one program at two ages, not
+two programs. Merging them loses nothing and
+gains 2.5's archive and records back into the
+tree. The merged build stands as its own repo,
+private, beside its parents — what the Captain
+does with it is the Captain's call.
